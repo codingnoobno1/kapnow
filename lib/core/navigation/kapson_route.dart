@@ -1,0 +1,1 @@
+export '../../features/shell/kapson_route_impl.dart';
